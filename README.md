@@ -15,7 +15,7 @@
 - Pydantic Settings
 - PyMuPDF
 - FAISS
-- OpenAI Python SDK（对接 DashScope compatible API）
+- OpenAI Compatible SDK（对接 DashScope compatible API）
 
 ### 前端
 
@@ -75,7 +75,7 @@ PDF_RAG_Assistant/
 |   |   |-- vectorstore/
 |   |   `-- main.py
 |   |-- requirements.txt
-|   `-- storage/
+|   `-- storage/  (本地运行目录，uploads/indexes 不提交)
 |-- frontend/
 |   |-- src/
 |   |-- package.json
@@ -132,8 +132,8 @@ npm.cmd run dev -- --host 127.0.0.1 --port 5173
 ```env
 DASHSCOPE_API_KEY=
 DASHSCOPE_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
-LLM_MODEL=qwen-plus
-EMBEDDING_MODEL=text-embedding-v4
+LLM_MODEL=deepseek-v4-flash
+EMBEDDING_MODEL=text-embedding-v3
 DEBUG=false
 CHUNK_SIZE=500
 CHUNK_OVERLAP=100
