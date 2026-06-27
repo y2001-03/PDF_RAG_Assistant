@@ -1,0 +1,136 @@
+:root {
+  font-family: "Segoe UI", "PingFang SC", sans-serif;
+  color: #14213d;
+  background:
+    radial-gradient(circle at top left, rgba(255, 183, 3, 0.35), transparent 32%),
+    linear-gradient(135deg, #f7f4ea 0%, #eaf2ff 55%, #d8ebff 100%);
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.page-shell {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+
+.hero-section {
+  margin-bottom: 28px;
+  padding: 28px;
+  border: 1px solid rgba(20, 33, 61, 0.08);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 50px rgba(20, 33, 61, 0.08);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #ff7b00;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.hero-section h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 4rem);
+}
+
+.hero-copy {
+  max-width: 760px;
+  margin: 14px 0 0;
+  color: #425466;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.panel-card {
+  min-height: 420px;
+  border-radius: 22px;
+}
+
+.panel-header,
+.panel-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.panel-actions {
+  margin-top: 16px;
+  justify-content: flex-end;
+}
+
+.upload-icon {
+  font-size: 48px;
+  color: #ff7b00;
+}
+
+.upload-tip {
+  color: #6b7280;
+}
+
+.chat-history {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 260px;
+  max-height: 260px;
+  margin-bottom: 16px;
+  padding-right: 4px;
+  overflow-y: auto;
+}
+
+.chat-bubble {
+  padding: 14px 16px;
+  border-radius: 18px;
+}
+
+.chat-bubble p {
+  margin: 8px 0 0;
+  white-space: pre-wrap;
+}
+
+.chat-bubble.user {
+  background: #14213d;
+  color: #ffffff;
+}
+
+.chat-bubble.assistant {
+  background: #f5f7fb;
+  color: #14213d;
+}
+
+.source-item p {
+  margin: 6px 0 0;
+  color: #6b7280;
+  word-break: break-all;
+}
+
+@media (max-width: 1080px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
